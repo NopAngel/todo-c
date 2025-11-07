@@ -1,0 +1,19 @@
+TODO-C
+
+This is an TODO created with C. It's interactive in TUIs.
+
+SHORTCUT
+=======
+
+r - Rename in the selected list
+q - Exit
+Tab - Move between the "DONE" and TODO sections.
+Enter - Change that specific TODO to DONE.
+n - Create a new TODO
+
+`You can move with the up and down arrows`
+
+LICENSE
+=======
+
+The license is APACHE-2.0; you can consult the "LICENSE" file for more information.
